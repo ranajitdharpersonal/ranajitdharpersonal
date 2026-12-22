@@ -539,7 +539,7 @@
     <br/>
     <b>Achievement:</b> 👑 <b>Theme-Based Award Winner</b> for architecting a highly resilient AI workforce.
     <br/>
-    <b>Project:</b> <i>YES AI MASTER (Analyst Mode)</i> — Real-time data synthesis and gitlab integration.
+    <b>Project:</b> <i>YES AI MASTER </i> — Real-time data synthesis and gitlab integration.
   </li>
     <br/>
   <li>
